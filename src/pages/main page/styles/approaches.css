@@ -1,0 +1,30 @@
+
+.approchesContainer {
+  background-color: var(--color-primary);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  gap: 40px;
+  padding: 4% 31%;
+}
+
+
+
+@media (max-width: 1024px) {
+  .approchesContainer {
+    padding: 10%;
+  }
+}
+
+@media (max-width: 1924px) {
+  .approchesContainer {
+    padding: 10%;
+  }
+}
+@media (max-width: 768px) {
+  .approchesContainer {
+    padding: 10% 2%;
+  }
+}

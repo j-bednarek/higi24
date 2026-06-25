@@ -1,0 +1,344 @@
+.aboutUsPageWrapper {
+    background-color: var(--color-background);
+    width: 100%;
+    overflow-x: hidden;
+    max-width: 2560px;
+}
+.menu-container {
+    position: relative;
+    z-index: 1000;
+    width: 100%;
+}
+.top {
+    height: 70vh;
+    background-image: url('/bgaboutus.jpg');
+    background-position: center;
+    background-position-y: 120%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+.animation{
+    animation:animation 3s linear infinite;
+}
+@keyframes animation {
+    0%{
+        filter: hue-rotate(0deg);
+    }
+
+    100%{
+        filter: hue-rotate(360deg);
+    }
+}
+.top h1 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    margin: 0;
+}
+
+.mid {
+    text-align: center;
+    min-height: 30vh;
+    padding: 3% 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--color-background);
+    line-height: 40px;
+    color: white;
+}
+
+.bot {
+    display: flex;
+    width: 100%;
+    min-height: 50vh;
+    background-color: var(--color-background-light);
+    justify-content: center;
+    align-items: center;
+    padding: 2%;
+}
+
+.bot div {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1%;
+    line-height: 40px;
+    gap: 40px;
+}
+
+.bot img {
+    width: 70%;
+    aspect-ratio: 10/9;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.bot h4 {
+    width: 100%;
+    text-align: justify;
+    font-weight: normal;
+}
+
+.bot .right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.offers {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    padding: 5%;
+    background-color: var( --color-background);
+    color: white;
+}
+
+.offers div {
+    width: 40%;
+}
+
+.offers .img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+ul {
+    margin-top: 4%;
+
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+ul li img {
+    width: 30px;
+    margin-right: 15px;
+}
+
+.advantages {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-background-light);
+    width: 100%;
+    padding: 3%;
+}
+
+.advantages h2 {
+
+    text-align: center;
+    margin-bottom: 4%;
+}
+
+.advantagesContainer {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+
+
+}
+
+.advantages div {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    width: 33.3%;
+    padding: 0% 4%;
+    gap: 20px;
+
+}
+
+
+.advantages img {
+    width: 60px;
+    height: auto;
+}
+
+.partners {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    width: 100%;
+    padding: 3%;
+    background-color: var( --color-background);
+}
+.partners h2{
+    text-align: center;
+}
+.partner {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.partners-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.partners-grid img {
+    width: 15%;
+
+    margin:2%;
+    object-fit: contain;
+}
+
+.contact {
+    background-image: url('./assets/backiee-265661-landscape.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    gap: 40px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+
+
+.contact h4 {
+
+    text-align: center;
+    width: 50%;
+}
+
+
+
+.prodBtn:hover {
+    background-color: #555;
+}
+
+@media screen and (max-width: 1024px) {
+    .mid {
+        padding: 5% 10%;
+    }
+    .advantages div{
+        padding: 1%;
+    }
+    .contact h4{
+        width: 80%;
+    }
+    .bot div, .offers div {
+        width: 48%;
+    }
+
+
+}
+@media screen and (min-width: 768px){
+    .advantages div {
+        border-right: 2px solid var(--color-text);
+}
+    .advantages div:last-child {
+        border: none;
+    }
+}
+@media screen and (max-width: 768px) {
+
+    .top {
+        height: 50vh;
+        background-attachment: scroll;
+    }
+    .top h1 {
+
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .mid {
+        padding: 10% 5%;
+    }
+
+
+    .bot {
+        flex-direction: column;
+        padding: 10% 5%;
+    }
+    .bot div {
+        width: 100%;
+        padding: 0;
+        margin-bottom: 20px;
+    }
+    .bot .right {
+        margin-top: 20px;
+    }
+    .bot img {
+        width: 100%;
+    }
+
+    .offers {
+        flex-direction: column-reverse;
+        padding: 10% 5%;
+    }
+    .offers div {
+        width: 100%;
+    }
+    .offers .img {
+        margin-bottom: 30px;
+    }
+
+
+    .advantagesContainer {
+        flex-direction: column;
+        align-items: center;
+        border-bottom: none;
+    }
+    .advantages div {
+        width: 90%;
+        margin-bottom: 40px;
+        border-bottom: 1px solid rgba(255,255,255,0.3);
+        padding-bottom: 20px;
+        border-right: none;
+    }
+
+    .advantages div:last-child {
+        border: none;
+    }
+    .advantages div:last-child {
+        border-bottom: none;
+    }
+
+    .partner {
+        width: 100%;
+    }
+    .partners-grid img {
+        width: 45%;
+        padding: 10px;
+    }
+
+.contact h4 {
+    width: 100%;
+}
+
+}
