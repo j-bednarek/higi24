@@ -52,3 +52,4 @@ Strona internetowa stworzona dla firmy z branży artykułów higienicznych. Proj
    ```
 
 Wymagane zmienne środowiskowe opisane są w pliku `.env.example`.
+Wszelkie grafiki/filmiki użyte w projekcie są własnością ich odpowiednich właścicieli.
